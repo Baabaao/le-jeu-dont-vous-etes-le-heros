@@ -12,6 +12,10 @@ Ce projet est un jeu à choix dans lequel vous êtes un héros devant sauver la 
 1. Cloner le dépôt
 2. Ouvrir `index.html` dans un navigateur
 
+## Lien du jeu 
+
+https://baabaao.github.io/le-jeu-dont-vous-etes-le-heros/
+
 ## Auteur 
 
 Matthias Bruey
