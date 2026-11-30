@@ -1,6 +1,6 @@
 # Le jeu dont vous êtes le héros
 
-Ce projet est un jeu à choix dans lequel vous êtes un héros devant sauver la fille du forgeron d'un ogre. Vos choix vous permettront, ou pas, de vaincre l'ogre et de la sauver.
+Ce projet est un jeu à choix dans lequel vous êtes un héros devant sauver la fille du forgeron, d'un ogre. Vos choix vous permettront, ou pas, de vaincre l'ogre et de la sauver.
 
 ## Technologies
 
